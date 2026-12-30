@@ -2,6 +2,7 @@
 title: "How to Stream Torrents on Your Smart TV with Stremio + Webtor"
 description: "How to stream torrents on Stremio and watch them on a Smart TV — step by step with the Webtor addon. No downloads, no torrent client, works on Samsung, LG and Android TV."
 date: 2026-03-22T12:00:00+03:00
+lastmod: 2026-12-30T12:00:00+03:00
 slug: "stream-torrents-smart-tv-stremio-webtor"
 translationKey: "stream-torrents-smart-tv-stremio-webtor"
 series: "Torrent Basics"
@@ -9,7 +10,7 @@ series: "Torrent Basics"
 
 One of the most common requests we've received since launching [Stremio integration](/en/post/watch-your-torrents-on-tv-with-stremio/) is: "How exactly do I set this up on my TV?"
 
-Fair question. Smart TVs come in many flavors — Android TV, Fire Stick, Apple TV, Chromecast — and the setup varies slightly depending on what you have. This guide covers all of them.
+Fair question. Smart TVs come in many flavors — Android TV, Samsung, LG, Fire Stick, Apple TV, Chromecast — and the setup varies slightly depending on what you have. This guide covers all of them.
 
 By the end, you'll have Stremio running on your TV with your personal Webtor library connected, ready to stream torrents with a single click.
 
@@ -43,6 +44,16 @@ Android TV has native Stremio support.
 3. Install it and sign in with your Stremio account
 
 That's it — Stremio runs natively on Android TV and the experience is smooth.
+
+### Samsung and LG TVs
+
+Samsung and LG sets don't run Android, but Stremio has its own app for both. It covers Samsung models from 2019 onwards and LG models from 2020 onwards.
+
+1. Open the app store on your TV (**Apps** on Samsung, **LG Content Store** or **Apps** on LG)
+2. Search for **Stremio**. If the search on an LG TV finds nothing, look in the **Entertainment** category
+3. Install it and sign in with your Stremio account
+
+If your TV is older than that, or the app isn't offered in your country, plug in a streaming device such as a Fire Stick or a Chromecast with Google TV and follow the steps for it below.
 
 ### Amazon Fire Stick / Fire TV
 
@@ -161,7 +172,7 @@ No NAS, no media server, no file transfers. Just torrents playing on your TV lik
 
 ## Final thoughts
 
-Setting up Stremio with Webtor takes about five minutes, and once it's done, you have a personal streaming service powered by your own torrent library. It works on Android TV, Fire Stick, Apple TV, and Chromecast — essentially any screen in your house.
+Setting up Stremio with Webtor takes about five minutes, and once it's done, you have a personal streaming service powered by your own torrent library. It works on Android TV, Samsung, LG, Fire Stick, Apple TV, and Chromecast — essentially any screen in your house.
 
 If you haven't set up Stremio yet, start here:
 [Stremio setup instructions on Webtor](https://webtor.io/instructions/stremio)
